@@ -1,0 +1,12 @@
+{
+  "name": "그린팩솔루션 (가상)",
+  "product": "농식품 부산물 기반 포장재",
+  "revenue": 400000000,
+  "grant": 100000000,
+  "variable_cost": 300000000,
+  "fixed_cost": 130000000,
+  "repeat_customers": 6,
+  "customers": 10,
+  "pre_money": 2000000000,
+  "investment": 500000000
+}
